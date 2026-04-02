@@ -13,7 +13,7 @@ Proyek ini adalah implementasi **Simple LMS** menggunakan framework Django dan d
 
 Sesuai dengan deliverables tugas, struktur proyek diatur sebagai berikut:
 
----text
+```text
 simple-lms/
 ├── config/              # Konfigurasi utama Django (Settings, URLs, WSGI)
 ├── manage.py            # Django utility
@@ -22,7 +22,7 @@ simple-lms/
 ├── docker-compose.yml   # Orchestration services
 ├── .env.example         # Contoh template environment variables
 └── README.md            # Dokumentasi proyek
----
+```
 
 ## Cara Menjalankan Project
 1. Persiapan
@@ -42,7 +42,8 @@ docker-compose exec web python manage.py migrate
 Buka browser dan akses alamat berikut:
 
 Django Welcome Page: http://localhost:8000
-Django Admin: http://localhost:8000/admin
+
+Django Admin:  http://localhost:8000/admin
 
 ## Konfigurasi Environment
 Konfigurasi menggunakan variabel lingkungan di docker-compose.yml:
