@@ -13,7 +13,7 @@ Proyek ini adalah implementasi **Simple LMS** menggunakan framework Django dan d
 
 Sesuai dengan deliverables tugas, struktur proyek diatur sebagai berikut:
 
-
+---text
 simple-lms/
 ├── config/              # Konfigurasi utama Django (Settings, URLs, WSGI)
 ├── manage.py            # Django utility
