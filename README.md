@@ -13,7 +13,7 @@ Proyek ini adalah implementasi **Simple LMS** menggunakan framework Django dan d
 
 Sesuai dengan deliverables tugas, struktur proyek diatur sebagai berikut:
 
-```text
+
 simple-lms/
 ├── config/              # Konfigurasi utama Django (Settings, URLs, WSGI)
 ├── manage.py            # Django utility
@@ -22,6 +22,7 @@ simple-lms/
 ├── docker-compose.yml   # Orchestration services
 ├── .env.example         # Contoh template environment variables
 └── README.md            # Dokumentasi proyek
+---
 
 ## Cara Menjalankan Project
 1. Persiapan
@@ -64,7 +65,7 @@ Konfigurasi menggunakan variabel lingkungan di docker-compose.yml:
 ![Docker Container Status](screenshots/docker-status.png)
 *Menunjukkan container lms_web_container dan lms_db_container dalam status Running (Up).*
 
----
+
 
 Developed by: [Muhammad Afrille Samudra]
-```
+
